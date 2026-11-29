@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danish | Full Stack Web Developer</title>
+<meta name="description" content="Portfolio of Danish, Full Stack Web Developer from Hyderabad, Pakistan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="nav">
+  <a href="#home" class="logo">Danish<span>.</span></a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <button id="theme" class="icon-btn" aria-label="Switch dark or light mode"><i class="fa-solid fa-circle-half-stroke"></i></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello"><i class="fa-solid fa-hand-wave"></i> Hi, I'm</p>
+    <h1>Danish</h1>
+    <p class="role">Full Stack Web Developer <span id="typed" aria-hidden="true"></span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lead">Student developer building full-stack web applications with JavaScript, HTML, CSS and PHP. Looking for a software engineering internship.</p>
+    <div class="actions">
+      <a class="btn primary" href="assets/Danish_Resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+      <a class="btn" href="#contact"><i class="fa-solid fa-envelope"></i> Contact me</a>
+      <a class="btn" href="#projects"><i class="fa-solid fa-code"></i> View projects</a>
+    </div>
+    <ul class="meta">
+      <li><i class="fa-solid fa-location-dot"></i> Hyderabad, Pakistan</li>
+      <li><i class="fa-solid fa-phone"></i> <a href="tel:+923103526125">+92 310 3526125</a></li>
+      <li><i class="fa-solid fa-envelope"></i> <a href="mailto:danishbheel786@gmail.com">danishbheel786@gmail.com</a></li>
+    </ul>
+  </div>
+  <div class="scene" id="scene" aria-hidden="true">
+    <div class="cube">
+      <div class="face f1"><i class="fa-brands fa-js"></i></div>
+      <div class="face f2"><i class="fa-brands fa-php"></i></div>
+      <div class="face f3"><i class="fa-brands fa-html5"></i></div>
+      <div class="face f4"><i class="fa-brands fa-css3-alt"></i></div>
+      <div class="face f5"><i class="fa-brands fa-react"></i></div>
+      <div class="face f6"><i class="fa-solid fa-database"></i></div>
+    </div>
+    <div class="orbit o1"><i class="fa-brands fa-github"></i></div>
+    <div class="orbit o2"><i class="fa-solid fa-terminal"></i></div>
+    <div class="shadow"></div>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <h2><i class="fa-solid fa-user"></i> Summary</h2>
+  <p class="wide tilt glass">Motivated student developer with a strong command of JavaScript, HTML, CSS, and PHP, and hands-on experience building full-stack web applications. I maintain a strong academic record while independently building portfolio projects to strengthen my backend and full-stack skills. I'm seeking a software engineering internship to contribute my technical skills and continue growing as a full-stack developer.</p>
+</section>
+
+<section id="projects" class="reveal">
+  <h2><i class="fa-solid fa-laptop-code"></i> Projects</h2>
+  <div class="projects">
+    <article class="card tilt c1">
+      <div class="ico"><i class="fa-brands fa-php"></i></div>
+      <h3>Full Stack Dynamic Faculty Website</h3>
+      <p class="stack">Core PHP + MySQL</p>
+      <p>Role-based faculty platform (Admin/HoD/Teacher/Student) with secure authentication, a full CRUD admin panel, AJAX-powered search, and a database-driven, responsive public site.</p>
+      <a class="link" href="#" data-repo="faculty" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    </article>
+    <article class="card tilt c2">
+      <div class="ico"><i class="fa-solid fa-users-gear"></i></div>
+      <h3>Employee Management System</h3>
+      <p class="stack">HTML, CSS, JavaScript</p>
+      <p>Built a full CRUD employee management app with a dashboard, statistics cards, and search/filter/sort functionality, all persisted with Local Storage. Included form validation, toast notifications, dark mode, and a fully responsive layout, with the codebase split into clean modules (storage, CRUD logic, UI rendering, validation).</p>
+      <a class="link" href="#" data-repo="employee" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    </article>
+    <article class="card tilt c3">
+      <div class="ico"><i class="fa-solid fa-cloud-sun-rain"></i></div>
+      <h3>Weather Dashboard</h3>
+      <p class="stack">HTML, CSS, JavaScript</p>
+      <p>Built a responsive weather app with live city search, 5-day forecast, and current-location weather via the Geolocation API. Included °C/°F conversion, dark/light mode, and recent-search history via Local Storage, with an animated sky background that renders dynamically from real weather data.</p>
+      <a class="link" href="#" data-repo="weather" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2><i class="fa-solid fa-bolt"></i> Skills</h2>
+  <ul class="skills">
+    <li class="tilt s1"><i class="fa-brands fa-js"></i>JavaScript</li>
+    <li class="tilt s2"><i class="fa-brands fa-php"></i>PHP</li>
+    <li class="tilt s3"><i class="fa-brands fa-html5"></i>HTML</li>
+    <li class="tilt s4"><i class="fa-brands fa-css3-alt"></i>CSS</li>
+    <li class="tilt s5"><i class="fa-brands fa-react"></i>React JS</li>
+  </ul>
+</section>
+
+<section id="education" class="reveal">
+  <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+  <div class="edu tilt glass">
+    <i class="fa-solid fa-building-columns"></i>
+    <div>
+      <h3>Bachelor of Science: Software Engineering</h3>
+      <p>University of Sindh Jamshoro, Sindh Pakistan</p>
+      <p class="stack">Expected: December 2027</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2><i class="fa-solid fa-paper-plane"></i> Contact</h2>
+  <div class="contact-grid">
+    <div>
+      <p class="wide">Have an internship, project or question? Send a message and it opens in your email app, or reach me directly.</p>
+      <ul class="info">
+        <li><i class="fa-solid fa-phone"></i><a href="tel:+923103526125">+92 310 3526125</a></li>
+        <li><i class="fa-solid fa-envelope"></i><a href="mailto:danishbheel786@gmail.com">danishbheel786@gmail.com</a></li>
+        <li><i class="fa-solid fa-location-dot"></i>Hyderabad, Pakistan</li>
+      </ul>
+      <a class="btn primary" href="assets/Danish_Resume.pdf" download><i class="fa-solid fa-download"></i> Download CV</a>
+    </div>
+    <form id="form" class="glass" novalidate>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <p id="error" class="error" role="alert"></p>
+      <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="year"></span> Danish. Full Stack Web Developer.</footer>
+<div id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
